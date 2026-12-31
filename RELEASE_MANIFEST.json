@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_promptdet_model.pth",
+      "run": "ov_promptdet",
+      "sha256": "59ba2547e540ac1fd8376989bfb626fb47466fd244bdc0359c758f372b1118b8",
+      "mb": 19.4
+    }
+  ]
+}
