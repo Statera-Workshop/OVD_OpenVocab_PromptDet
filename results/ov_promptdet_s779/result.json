@@ -1,0 +1,34 @@
+{
+  "model": "ov_promptdet_s779",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.9113865344796176,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 13:46:13",
+  "extra": {
+    "params": 4825382,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 779,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9317540541329074,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 17982,
+    "train_min": 9.0,
+    "peak_vram_gb": 1.97,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.00304001978902,
+  "last10_loss": 0.0773158809182425,
+  "steps": 5687,
+  "gpu_h": 0.151,
+  "end": "2027-01-01 13:55:17"
+}
